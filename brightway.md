@@ -50,6 +50,10 @@ A comprehensive video tutorial explaining every step in great detail is availabl
 | 5 Elite         | LEQI         | ✅        | Turbojeet           |
 | 6               | LEQI         | ✅        | telefon01           |
 | 6 Lite          | LEQI         | ✅        | atte11111           |
+| 6 Ultra         | Brightway    | ✅        | —                   |
+| 6 Max           | Brightway    | ✅        | —                   |
+
+> **6 Ultra / 6 Max** use ST-Link (not the UART flasher below). See [6 Ultra / 6 Max ST-Link guide](/6ultra-6max).
 
 > Note: If you own a model marked as TBA (To Be Announced), please be aware that the process hasn't been fully tested yet. You can help by testing and reporting your results.
 
