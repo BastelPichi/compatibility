@@ -6,7 +6,7 @@ You do **not** need to change the serial number (SN). Use the dump as-is in the 
 
 ## Steps
 
-1. Hook up an ST-Link V2 to the controller SWD pads (SWDIO / SWCLK / GND / 3.3V). Pinout example (3 Lite board; pad locations can differ on 6 Ultra / 6 Max):
+1. Hook up an ST-Link V2 to the controller SWD pads (**SWDIO / SWCLK / GND / 3.3V**). On **6 Ultra / 6 Max** those pads are silkscreen-labeled on the board. General SWD wiring example (3 Lite photo from stlink-lks32):
 
    ![SWD pinout](https://dnandha.github.io/stlink-lks32/swd_pinout.png)
 
